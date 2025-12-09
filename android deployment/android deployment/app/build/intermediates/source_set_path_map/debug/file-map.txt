@@ -1,0 +1,14 @@
+org.tensorflow.lite.examples.classification.app-transition-1.0.0-0 C:\Users\fazil\.gradle\caches\8.9\transforms\0dab11efdd5fe58b800da3cf6cb491d6\transformed\transition-1.0.0\res
+org.tensorflow.lite.examples.classification.app-appcompat-1.0.0-1 C:\Users\fazil\.gradle\caches\8.9\transforms\44accbe5d370cc5ea4d3b7d299bbe0d6\transformed\appcompat-1.0.0\res
+org.tensorflow.lite.examples.classification.app-coordinatorlayout-1.0.0-2 C:\Users\fazil\.gradle\caches\8.9\transforms\5970f6162a680982be188aa2c156267d\transformed\coordinatorlayout-1.0.0\res
+org.tensorflow.lite.examples.classification.app-recyclerview-1.0.0-3 C:\Users\fazil\.gradle\caches\8.9\transforms\b6dc2e9005dcc8b83a263b1c75af7313\transformed\recyclerview-1.0.0\res
+org.tensorflow.lite.examples.classification.app-core-1.0.0-4 C:\Users\fazil\.gradle\caches\8.9\transforms\c06a990c0dced9f9539a504d6462c0af\transformed\core-1.0.0\res
+org.tensorflow.lite.examples.classification.app-material-1.0.0-5 C:\Users\fazil\.gradle\caches\8.9\transforms\e06d6214d185260c0841b60b1e901415\transformed\material-1.0.0\res
+org.tensorflow.lite.examples.classification.app-cardview-1.0.0-6 C:\Users\fazil\.gradle\caches\8.9\transforms\f495d85bb18be9f1e2cc9fc15537ca9b\transformed\cardview-1.0.0\res
+org.tensorflow.lite.examples.classification.app-pngs-7 C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\build\generated\res\pngs\debug
+org.tensorflow.lite.examples.classification.app-resValues-8 C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\build\generated\res\resValues\debug
+org.tensorflow.lite.examples.classification.app-packageDebugResources-9 C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+org.tensorflow.lite.examples.classification.app-packageDebugResources-10 C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+org.tensorflow.lite.examples.classification.app-merged_res-11 C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\build\intermediates\merged_res\debug
+org.tensorflow.lite.examples.classification.app-debug-12 C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\debug\res
+org.tensorflow.lite.examples.classification.app-main-13 C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\res

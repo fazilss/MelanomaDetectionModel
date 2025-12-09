@@ -1,0 +1,134 @@
+[
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/layout_tfe_ic_activity_camera.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/layout/tfe_ic_activity_camera.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable_ic_baseline_add.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable/ic_baseline_add.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable-xxhdpi_icn_chevron_up.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable-xxhdpi/icn_chevron_up.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable-hdpi_ic_launcher.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-pngs-7:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable_bottom_sheet_bg.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable/bottom_sheet_bg.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/layout_tfe_ic_camera_connection_fragment.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/layout/tfe_ic_camera_connection_fragment.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable-xxhdpi_icn_chevron_down.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable-xxhdpi/icn_chevron_down.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable-xxhdpi_tfl2_logo_dark.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable-xxhdpi/tfl2_logo_dark.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/layout_tfe_ic_layout_bottom_sheet.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/layout/tfe_ic_layout_bottom_sheet.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable_ic_launcher_background.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable_ic_baseline_remove.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable/ic_baseline_remove.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable-mdpi_ic_launcher.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable_rectangle.xml.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable/rectangle.xml"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable-xxhdpi_ic_launcher.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.tensorflow.lite.examples.classification.app-merged_res-11:/drawable-xxhdpi_tfl2_logo.png.flat",
+        "source": "org.tensorflow.lite.examples.classification.app-main-13:/drawable-xxhdpi/tfl2_logo.png"
+    }
+]

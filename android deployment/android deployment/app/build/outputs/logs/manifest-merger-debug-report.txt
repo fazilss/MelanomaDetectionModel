@@ -1,0 +1,194 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:1:1-28:12
+INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:1:1-28:12
+INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:1:1-28:12
+INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:1:1-28:12
+MERGED from [com.google.android.material:material:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\e06d6214d185260c0841b60b1e901415\transformed\material-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\44accbe5d370cc5ea4d3b7d299bbe0d6\transformed\appcompat-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\f8cfdb272317437b4f8a9a0f80f31d71\transformed\fragment-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\a847014734d66f22f0463ca01b5399c0\transformed\vectordrawable-animated-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\b6dc2e9005dcc8b83a263b1c75af7313\transformed\recyclerview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\673112451e878ed39a958dd8b25f3642\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\5970f6162a680982be188aa2c156267d\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [org.tensorflow:tensorflow-lite-support:0.4.3] C:\Users\fazil\.gradle\caches\8.9\transforms\d8e1062e4dea0b0d83ed6b820f6f2242\transformed\jetified-tensorflow-lite-support-0.4.3\AndroidManifest.xml:2:1-5:12
+MERGED from [org.tensorflow:tensorflow-lite:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\2a7f223f62145677902128d54322b070\transformed\jetified-tensorflow-lite-2.12.0\AndroidManifest.xml:2:1-11:12
+MERGED from [org.tensorflow:tensorflow-lite-gpu:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\7781b72d4feefa6e2005315fa9deb4a7\transformed\jetified-tensorflow-lite-gpu-2.12.0\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\31d3a56f5a44dfe35222d8b241cb532e\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\8ce64b0c7897f936ac4d1679dfbfcbc2\transformed\vectordrawable-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\5a0e03448c89da8be74a31a54206ae0d\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\285a26435b142b523ebb779bc8fa9f8b\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\9f00c33fbc5ed626bc043c09473cd2b8\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\d733e54f85ab54d8a1efb7300f14cb68\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\0dab11efdd5fe58b800da3cf6cb491d6\transformed\transition-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\b95c737bacec6656e6923a09965f2bc4\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\2cd74592e4f9f94033b95bd4e3704bb7\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\ca47fbbd09bb395609b5c2d6e6440a19\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\c06a990c0dced9f9539a504d6462c0af\transformed\core-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\bb7a352eaf5081090ea29467c03416bd\transformed\versionedparcelable-1.0.0\AndroidManifest.xml:17:1-25:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\c096e041a7f6313a0df3a9de5ed0a354\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\f495d85bb18be9f1e2cc9fc15537ca9b\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\45199660ea52e5e7568c7778c493e867\transformed\lifecycle-runtime-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\6200e492c7314f6eadc45ecb6da6f6d6\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\6fb303ab4d1f4616921e7e0d71943d7a\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\0dc715c438a6d1217abce2a902b8707b\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\f2fdeb5a6c39689d418b58716c589266\transformed\lifecycle-viewmodel-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\6efe48a95b7f2aa8591bede0ae289a67\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\7b5b9a190dd4adb4f529b166a1911ac1\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\4ebe9773f12c4e7318a4075c39f374fa\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\30115a19e41bea22a33983a870e9e5f1\transformed\core-runtime-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [org.tensorflow:tensorflow-lite-support-api:0.4.3] C:\Users\fazil\.gradle\caches\8.9\transforms\0808524c3d3dd03bf20e7a20b275a876\transformed\jetified-tensorflow-lite-support-api-0.4.3\AndroidManifest.xml:2:1-5:12
+MERGED from [org.tensorflow:tensorflow-lite-api:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\bc317c7e1405b4fb3b9b1ce725b7f160\transformed\jetified-tensorflow-lite-api-2.12.0\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\fazil\.gradle\caches\8.9\transforms\de328d1c5555e3de8591cd3840652897\transformed\jetified-image-1.0.0-beta1\AndroidManifest.xml:2:1-9:12
+	package
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:2:5-58
+		INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:1:11-69
+uses-sdk
+ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:4:5-17
+INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:4:5-17
+INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:4:5-17
+MERGED from [com.google.android.material:material:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\e06d6214d185260c0841b60b1e901415\transformed\material-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\e06d6214d185260c0841b60b1e901415\transformed\material-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\44accbe5d370cc5ea4d3b7d299bbe0d6\transformed\appcompat-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\44accbe5d370cc5ea4d3b7d299bbe0d6\transformed\appcompat-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\f8cfdb272317437b4f8a9a0f80f31d71\transformed\fragment-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\f8cfdb272317437b4f8a9a0f80f31d71\transformed\fragment-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\a847014734d66f22f0463ca01b5399c0\transformed\vectordrawable-animated-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\a847014734d66f22f0463ca01b5399c0\transformed\vectordrawable-animated-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\b6dc2e9005dcc8b83a263b1c75af7313\transformed\recyclerview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\b6dc2e9005dcc8b83a263b1c75af7313\transformed\recyclerview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\673112451e878ed39a958dd8b25f3642\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\673112451e878ed39a958dd8b25f3642\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\5970f6162a680982be188aa2c156267d\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\5970f6162a680982be188aa2c156267d\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [org.tensorflow:tensorflow-lite-support:0.4.3] C:\Users\fazil\.gradle\caches\8.9\transforms\d8e1062e4dea0b0d83ed6b820f6f2242\transformed\jetified-tensorflow-lite-support-0.4.3\AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite-support:0.4.3] C:\Users\fazil\.gradle\caches\8.9\transforms\d8e1062e4dea0b0d83ed6b820f6f2242\transformed\jetified-tensorflow-lite-support-0.4.3\AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\2a7f223f62145677902128d54322b070\transformed\jetified-tensorflow-lite-2.12.0\AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\2a7f223f62145677902128d54322b070\transformed\jetified-tensorflow-lite-2.12.0\AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite-gpu:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\7781b72d4feefa6e2005315fa9deb4a7\transformed\jetified-tensorflow-lite-gpu-2.12.0\AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite-gpu:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\7781b72d4feefa6e2005315fa9deb4a7\transformed\jetified-tensorflow-lite-gpu-2.12.0\AndroidManifest.xml:6:5-7:38
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\31d3a56f5a44dfe35222d8b241cb532e\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\31d3a56f5a44dfe35222d8b241cb532e\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\8ce64b0c7897f936ac4d1679dfbfcbc2\transformed\vectordrawable-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\8ce64b0c7897f936ac4d1679dfbfcbc2\transformed\vectordrawable-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\5a0e03448c89da8be74a31a54206ae0d\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\5a0e03448c89da8be74a31a54206ae0d\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\285a26435b142b523ebb779bc8fa9f8b\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\285a26435b142b523ebb779bc8fa9f8b\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\9f00c33fbc5ed626bc043c09473cd2b8\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\9f00c33fbc5ed626bc043c09473cd2b8\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\d733e54f85ab54d8a1efb7300f14cb68\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\d733e54f85ab54d8a1efb7300f14cb68\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\0dab11efdd5fe58b800da3cf6cb491d6\transformed\transition-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\0dab11efdd5fe58b800da3cf6cb491d6\transformed\transition-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\b95c737bacec6656e6923a09965f2bc4\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\b95c737bacec6656e6923a09965f2bc4\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\2cd74592e4f9f94033b95bd4e3704bb7\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\2cd74592e4f9f94033b95bd4e3704bb7\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\ca47fbbd09bb395609b5c2d6e6440a19\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\ca47fbbd09bb395609b5c2d6e6440a19\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\c06a990c0dced9f9539a504d6462c0af\transformed\core-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\c06a990c0dced9f9539a504d6462c0af\transformed\core-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\bb7a352eaf5081090ea29467c03416bd\transformed\versionedparcelable-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\bb7a352eaf5081090ea29467c03416bd\transformed\versionedparcelable-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\c096e041a7f6313a0df3a9de5ed0a354\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\c096e041a7f6313a0df3a9de5ed0a354\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\f495d85bb18be9f1e2cc9fc15537ca9b\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\f495d85bb18be9f1e2cc9fc15537ca9b\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\45199660ea52e5e7568c7778c493e867\transformed\lifecycle-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\45199660ea52e5e7568c7778c493e867\transformed\lifecycle-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\6200e492c7314f6eadc45ecb6da6f6d6\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\6200e492c7314f6eadc45ecb6da6f6d6\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\6fb303ab4d1f4616921e7e0d71943d7a\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\6fb303ab4d1f4616921e7e0d71943d7a\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\0dc715c438a6d1217abce2a902b8707b\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\0dc715c438a6d1217abce2a902b8707b\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\f2fdeb5a6c39689d418b58716c589266\transformed\lifecycle-viewmodel-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\f2fdeb5a6c39689d418b58716c589266\transformed\lifecycle-viewmodel-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\6efe48a95b7f2aa8591bede0ae289a67\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\6efe48a95b7f2aa8591bede0ae289a67\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\7b5b9a190dd4adb4f529b166a1911ac1\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\7b5b9a190dd4adb4f529b166a1911ac1\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\4ebe9773f12c4e7318a4075c39f374fa\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\4ebe9773f12c4e7318a4075c39f374fa\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\30115a19e41bea22a33983a870e9e5f1\transformed\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\30115a19e41bea22a33983a870e9e5f1\transformed\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [org.tensorflow:tensorflow-lite-support-api:0.4.3] C:\Users\fazil\.gradle\caches\8.9\transforms\0808524c3d3dd03bf20e7a20b275a876\transformed\jetified-tensorflow-lite-support-api-0.4.3\AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite-support-api:0.4.3] C:\Users\fazil\.gradle\caches\8.9\transforms\0808524c3d3dd03bf20e7a20b275a876\transformed\jetified-tensorflow-lite-support-api-0.4.3\AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite-api:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\bc317c7e1405b4fb3b9b1ce725b7f160\transformed\jetified-tensorflow-lite-api-2.12.0\AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite-api:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\bc317c7e1405b4fb3b9b1ce725b7f160\transformed\jetified-tensorflow-lite-api-2.12.0\AndroidManifest.xml:6:5-7:38
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\fazil\.gradle\caches\8.9\transforms\de328d1c5555e3de8591cd3840652897\transformed\jetified-image-1.0.0-beta1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\fazil\.gradle\caches\8.9\transforms\de328d1c5555e3de8591cd3840652897\transformed\jetified-image-1.0.0-beta1\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:6:5-65
+	android:name
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:6:22-62
+uses-feature#android.hardware.camera
+ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:8:5-60
+	android:name
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:8:19-57
+uses-feature#android.hardware.camera.autofocus
+ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:9:5-70
+	android:name
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:9:19-67
+application
+ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:11:5-27:19
+INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:11:5-27:19
+MERGED from [com.google.android.material:material:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\e06d6214d185260c0841b60b1e901415\transformed\material-1.0.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\e06d6214d185260c0841b60b1e901415\transformed\material-1.0.0\AndroidManifest.xml:22:5-20
+MERGED from [org.tensorflow:tensorflow-lite:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\2a7f223f62145677902128d54322b070\transformed\jetified-tensorflow-lite-2.12.0\AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\2a7f223f62145677902128d54322b070\transformed\jetified-tensorflow-lite-2.12.0\AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite-gpu:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\7781b72d4feefa6e2005315fa9deb4a7\transformed\jetified-tensorflow-lite-gpu-2.12.0\AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite-gpu:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\7781b72d4feefa6e2005315fa9deb4a7\transformed\jetified-tensorflow-lite-gpu-2.12.0\AndroidManifest.xml:9:5-20
+MERGED from [androidx.core:core:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\c06a990c0dced9f9539a504d6462c0af\transformed\core-1.0.0\AndroidManifest.xml:22:5-89
+MERGED from [androidx.core:core:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\c06a990c0dced9f9539a504d6462c0af\transformed\core-1.0.0\AndroidManifest.xml:22:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\bb7a352eaf5081090ea29467c03416bd\transformed\versionedparcelable-1.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\bb7a352eaf5081090ea29467c03416bd\transformed\versionedparcelable-1.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [org.tensorflow:tensorflow-lite-api:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\bc317c7e1405b4fb3b9b1ce725b7f160\transformed\jetified-tensorflow-lite-api-2.12.0\AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite-api:2.12.0] C:\Users\fazil\.gradle\caches\8.9\transforms\bc317c7e1405b4fb3b9b1ce725b7f160\transformed\jetified-tensorflow-lite-api-2.12.0\AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\fazil\.gradle\caches\8.9\transforms\de328d1c5555e3de8591cd3840652897\transformed\jetified-image-1.0.0-beta1\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\fazil\.gradle\caches\8.9\transforms\de328d1c5555e3de8591cd3840652897\transformed\jetified-image-1.0.0-beta1\AndroidManifest.xml:7:5-20
+	android:extractNativeLibs
+		INJECTED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\c06a990c0dced9f9539a504d6462c0af\transformed\core-1.0.0\AndroidManifest.xml:22:18-86
+	android:supportsRtl
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:16:9-35
+	android:label
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:14:9-48
+	android:roundIcon
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:15:9-54
+	android:icon
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:13:9-43
+	android:allowBackup
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:12:9-35
+	android:theme
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:17:9-60
+activity#org.tensorflow.lite.examples.classification.ClassifierActivity
+ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:18:9-26:20
+	android:screenOrientation
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:21:13-49
+	android:label
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:20:13-52
+	android:name
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:19:13-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:22:13-25:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:23:17-69
+	android:name
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:23:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:24:17-77
+	android:name
+		ADDED from C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:24:27-74

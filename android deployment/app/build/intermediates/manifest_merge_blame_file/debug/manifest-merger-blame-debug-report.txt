@@ -1,0 +1,63 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="org.tensorflow.lite.examples.classification"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:4:5-17
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="29" />
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:6:5-65
+11-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:6:22-62
+12
+13    <uses-feature android:name="android.hardware.camera" />
+13-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:8:5-60
+13-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:8:19-57
+14    <uses-feature android:name="android.hardware.camera.autofocus" />
+14-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:9:5-70
+14-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:9:19-67
+15
+16    <application
+16-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:11:5-27:19
+17        android:allowBackup="true"
+17-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:12:9-35
+18        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+18-->[androidx.core:core:1.0.0] C:\Users\fazil\.gradle\caches\8.9\transforms\c06a990c0dced9f9539a504d6462c0af\transformed\core-1.0.0\AndroidManifest.xml:22:18-86
+19        android:debuggable="true"
+20        android:extractNativeLibs="true"
+21        android:icon="@mipmap/ic_launcher"
+21-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:13:9-43
+22        android:label="@string/tfe_ic_app_name"
+22-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:14:9-48
+23        android:roundIcon="@mipmap/ic_launcher_round"
+23-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:15:9-54
+24        android:supportsRtl="true"
+24-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:16:9-35
+25        android:testOnly="true"
+26        android:theme="@style/AppTheme.ImageClassification" >
+26-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:17:9-60
+27        <activity
+27-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:18:9-26:20
+28            android:name="org.tensorflow.lite.examples.classification.ClassifierActivity"
+28-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:19:13-47
+29            android:label="@string/tfe_ic_app_name"
+29-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:20:13-52
+30            android:screenOrientation="portrait" >
+30-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:21:13-49
+31            <intent-filter>
+31-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:22:13-25:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:23:17-69
+32-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:23:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:24:17-77
+34-->C:\Users\fazil\OneDrive\Desktop\Android\landmark - Copy\app\src\main\AndroidManifest.xml:24:27-74
+35            </intent-filter>
+36        </activity>
+37    </application>
+38
+39</manifest>
